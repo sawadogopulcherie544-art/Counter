@@ -1,6 +1,6 @@
 # Click Counter
 
-![Aperçu de Click Counter](./CounterImage.jpeg)
+![Aperçu de Click Counter](./image/Counter.png)
 
 Une petite application web qui permet d'incrémenter et de décrémenter un compteur en cliquant sur des boutons.
 
